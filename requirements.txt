@@ -1,0 +1,76 @@
+# CodeAlpha_BasicNetworkSniffer - Dependencies
+# Python 3.6+ required
+
+# Core Libraries
+scapy>=2.4.5  # Packet manipulation library for network packet capture and analysis
+
+# Optional Libraries for Enhanced Functionality
+colorama>=0.4.4  # For colored console output (optional)
+
+# Installation Instructions:
+# ===========================
+# 1. Install Python 3.6 or higher
+#    Ubuntu/Debian: sudo apt-get install python3
+#    Kali Linux: python3 is pre-installed
+#
+# 2. Install pip (Python package manager)
+#    Ubuntu/Debian: sudo apt-get install python3-pip
+#
+# 3. Install dependencies
+#    pip install -r requirements.txt
+#
+# 4. Alternative direct installation:
+#    pip install scapy
+#
+# Platform-Specific Requirements:
+# ================================
+# Kali Linux / Linux:
+#   - Use with root/sudo privileges
+#   - libpcap library (usually pre-installed)
+#   - Command: sudo python3 sniffer.py
+#
+# macOS:
+#   - Use with sudo
+#   - May require XCode Command Line Tools
+#   - Command: sudo python3 sniffer.py
+#
+# Windows:
+#   - Requires Npcap or WinPcap (https://npcap.com/)
+#   - Run as Administrator
+#   - Command: python sniffer.py (run cmd as admin)
+#   - Download Npcap: https://npcap.com/dist/npcap-1.0-oem.exe
+#
+# Virtual Environment Setup (Recommended):
+# ========================================
+# 1. Create virtual environment:
+#    python3 -m venv venv
+#
+# 2. Activate virtual environment:
+#    Linux/macOS: source venv/bin/activate
+#    Windows: venv\Scripts\activate
+#
+# 3. Install dependencies:
+#    pip install -r requirements.txt
+#
+# 4. Deactivate when done:
+#    deactivate
+#
+# Environment Details:
+# ====================
+# Recommended Setup:
+# - OS: Kali Linux or Ubuntu 20.04 LTS
+# - Platform: VirtualBox or VMware
+# - RAM: 2GB minimum
+# - Network: Bridged or NAT mode
+#
+# Troubleshooting:
+# ===============
+# If scapy installation fails:
+#   sudo apt-get install python3-scapy
+#
+# For permission issues:
+#   Always run with: sudo python3 sniffer.py
+#
+# For missing libpcap:
+#   Ubuntu/Debian: sudo apt-get install libpcap-dev
+#   Kali Linux: sudo apt-get install libpcap-dev
